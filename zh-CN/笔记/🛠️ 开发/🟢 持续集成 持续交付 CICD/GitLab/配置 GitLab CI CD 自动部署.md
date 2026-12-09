@@ -225,7 +225,7 @@ chmod u-w /etc/sudoers
 
 ### 编写 .gitlab-ci.yml 脚本
 
-接下来我们参考 [官方文档](https://docs.gitlab.com/ee/ci/yaml/README.html) 的格式，在 .gitlab-ci.yml 文件写入要执行的步骤和触发条件。
+接下来我们参考 [官方文档](https://docs.gitlab.com/ci/yaml/) 的格式，在 .gitlab-ci.yml 文件写入要执行的步骤和触发条件。
 编写完成后可以进入 GitLab 项目，然后选择 `CI/CD` -> `流水线` -> `CI lint`，打开**“验证您的GitLab CI配置”** 页面，在这里可以校验你的 .gitlab-ci.yml 文件语法是否正。
 
 #### 完整的 .gitlab-ci.yml 脚本如下
