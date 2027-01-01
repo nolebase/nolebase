@@ -2,7 +2,7 @@
   "name": "nolebase",
   "type": "module",
   "version": "1.0.0",
-  "packageManager": "pnpm@10.34.11",
+  "packageManager": "pnpm@12.31.0",
   "author": {
     "name": "Nólëbase",
     "email": "nolebase@ayaka.moe",
